@@ -1,11 +1,11 @@
 import React from "react";
-import resumePDF from "../assets/MiccoJamesAng_Resume.pdf";
+import resumePDF from "../assets/Allen-Resume.pdf";
 import "../styles/resume.css";
 
 const resumeHighlights = [
-  "Detailed timeline of school projects and personal builds.",
-  "Breakdown of the stacks, tools, and UI methodologies I lean on.",
-  "Snapshot of soft skills, collaboration style, and availability.",
+  "A structured timeline of academic and personal software projects.",
+  "A clear breakdown of the technologies, tools, and development methodologies I rely on.",
+  "A snapshot of soft skills, collaborative work style, and work availability",
 ];
 
 export default function Resume({ setCurrentSection }) {
@@ -15,9 +15,9 @@ export default function Resume({ setCurrentSection }) {
         {/* Capsule Section */}
         <div className="resume-capsule">
           <p className="capsule-label">Resume capsule</p>
-          <h1 className="capsule-title">A curated document that mirrors this rearranged UI.</h1>
+          <h1 className="capsule-title">A refined document that reflects this redesigned profile.</h1>
           <p className="capsule-desc">
-            I treat my resume like a living product—updated with academic projects, learning sprints, and the design systems I’m building. Download it to see how these layouts translate into responsibilities and impact.
+            I treat my resume as a continuously evolving asset—regularly updated with development projects, technical learnings, and systems I’ve engineered. Download it to see how concepts turn into real implementations, responsibilities, and measurable results.
           </p>
 
           <ul className="capsule-list">
@@ -51,17 +51,17 @@ export default function Resume({ setCurrentSection }) {
           <p className="snapshot-label">Snapshot</p>
           <h2 className="snapshot-title">What to expect inside</h2>
           <p className="snapshot-desc">
-            The document outlines my education, development journey, and the stack powering this layout — React, Framer Motion, and intentional content strategy.
+            This document details my education, development journey, and the technologies behind this site — including React, Framer Motion, and thoughtful content architecture.
           </p>
 
           <div className="snapshot-details">
             <div className="detail-box">
               <p className="detail-label">Focus</p>
-              <p className="detail-value">Frontend development & UI polish</p>
+              <p className="detail-value">Software development & system design</p>
             </div>
             <div className="detail-box">
               <p className="detail-label">Location</p>
-              <p className="detail-value">Cordova, Cebu, Philippines</p>
+              <p className="detail-value">Alegria, Cordova, Cebu, Philippines</p>
             </div>
             <div className="detail-box">
               <p className="detail-label">Availability</p>
@@ -70,7 +70,7 @@ export default function Resume({ setCurrentSection }) {
           </div>
 
           <p className="snapshot-note">
-            Want a guided tour of the resume? Reach out via the contact drawer in the header and I’ll walk you through the highlights.
+            If you’d like a guided explanation of my resume, simply contact me from the header and I’ll walk you through the essentials.
           </p>
         </div>
       </div>

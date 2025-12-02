@@ -1,20 +1,20 @@
 export const projects = [
   { 
     id: 1, 
-    title: 'Ecommerce App', 
-    desc: 'A full e-commerce application with modern UI and features', 
+    title: 'First React Component (My Profile)', 
+    desc: 'A personal profile interface built as my first React component.', 
     tags: ['React', 'Tailwind CSS'],
-    image: '/images/ecommerce.jpg',
-    link: 'https://github.com/JanAro1/Ecommerce-App'
+    image: '/images/MyProfile.png',
+    link: 'https://classroom.google.com/u/2/c/Nzg5MTIxOTE2ODYz/a/NzkwMzg2OTY5NTg4/details'
   },
 
   { 
     id: 2, 
-    title: 'Nike E-commerce', 
-    desc: 'Modern layout with video hero', 
+    title: 'Motor E-commerce', 
+    desc: 'An e-commerce website for motorcycle parts and accessories.', 
     tags: ['React', 'CSS'],
-    image: '/images/nike.jpg',
-    link: 'https://github.com/Miccojames/Miccoactivity' // ← Add your actual link here
+    image: '/images/Ecommerce.png',
+    link: 'https://github.com/allenskoy/appdev' // ← Add your actual link here
   },
 
   { 
@@ -22,7 +22,7 @@ export const projects = [
     title: 'First React Component',
     desc: 'My very first React component and the spark for how I approach UI building today.',
     tags: ['React', 'CSS'],
-    image: '/images/react-component.jpg',
-    link: 'https://github.com/YourUsername/First-React-Component' // ← Add your actual link here
+    image: '/images/allenskoy.jpg',
+    link: 'https://www.figma.com/design/kQtT3cfsnBL5CDDJjmGmz8/Personal-Profile-Interface?node-id=3-108&p=f&t=7mPjht3wZKzuN4gs-0' // ← Add your actual link here
   },
 ];

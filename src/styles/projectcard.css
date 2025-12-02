@@ -1,27 +1,28 @@
 .project-card {
-  background: #faf9f9;
-  border-radius: 10px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.95), var(--card));
+  border-radius: 14px;
   padding: 1.5rem;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-  color: #0b0c0c; /* fix: use dark text for readability */
+  box-shadow: 0 18px 50px rgba(12,14,20,0.06);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+  color: var(--dark);
+  border: 1px solid rgba(12,14,20,0.04);
 }
 
 .project-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 6px 12px rgba(0,0,0,0.35);
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: 0 30px 80px rgba(12,14,20,0.08);
 }
 
 .project-title {
-  font-size: 1.3rem;
-  font-weight: bold;
-  color: #131212;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--dark);
   margin-bottom: 0.5rem;
 }
 
 .project-desc {
-  font-size: 1rem;
-  color: #444;
+  font-size: 0.98rem;
+  color: var(--muted);
   margin-bottom: 1rem;
 }
 
@@ -32,18 +33,18 @@
 }
 
 .tag {
-  background: #111;
-  color: white;
-  padding: 0.3rem 0.8rem;
-  border-radius: 20px;
+  background: rgba(12,14,20,0.06);
+  color: var(--dark);
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
   font-size: 0.85rem;
-  font-weight: 500;
-  transition: background-color 0.3s ease, transform 0.2s ease;
+  font-weight: 600;
+  transition: background-color 0.2s ease, transform 0.18s ease;
 }
 
 .tag:hover {
-  background-color: #333;
-  transform: translateY(2px);
+  background-color: rgba(7,89,133,0.08);
+  transform: translateY(-3px);
   cursor: pointer;
 }
 
@@ -69,24 +70,23 @@
 .project-image {
   width: 100%;
   height: auto;
-  border-radius: 8px;
+  border-radius: 12px;
   margin-bottom: 1rem;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 8px 30px rgba(12,14,20,0.06);
 }
 .project-link {
   display: inline-block;
   margin-top: 0.75rem;
   padding: 0.5rem 1rem;
-  background-color: #0d0d0e;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
   color: #ffffff;
-  font-weight: 600;
+  font-weight: 700;
   text-decoration: none;
-  border-radius: 6px;
-  transition: background-color 0.3s ease, transform 0.3s ease;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 999px;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+  box-shadow: 0 8px 24px rgba(6,182,212,0.12);
 }
 
 .project-link:hover {
-  background-color: #494949;
-  transform: translateY(-2px);
+  transform: translateY(-3px);
 }

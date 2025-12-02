@@ -6,8 +6,18 @@
 }
 
 body {
-  background: #f4f4f4;
-  color: #222;
+  --bg: #f0f4f9;
+  --bg-accent: #e8f1ff;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --accent: #06b6d4;
+  --accent-2: #7c3aed;
+  --dark: #0b0c0c;
+  background: linear-gradient(135deg, #f0f4f9 0%, #f5e6ff 25%, #e8f1ff 50%, #f0f9ff 75%, #f3f4f6 100%);
+  background-attachment: fixed;
+  color: var(--dark);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 section {
@@ -25,4 +35,11 @@ a {
 }
 html {
   scroll-behavior: smooth;
+}
+
+/* Utility helpers */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
 }

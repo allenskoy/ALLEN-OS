@@ -24,28 +24,28 @@ export default function Contact() {
         <div className="contact-info">
           <div className="info-box">
             <h4>Email</h4>
-            <p>miccojamesang9@gmail.com</p>
-            <small>I ensure fast communication so you won’t be kept waiting.</small>
+            <p>Allen E. Inoc</p>
+            <small>I prioritize quick and responsive communication, so you’re never left waiting.</small>
           </div>
 
           <div className="info-box">
             <h4>Phone</h4>
-            <p>+63 961 701 1008</p>
-            <small>Open to communication and collaboration whenever needed.</small>
+            <p>+63 992 432 2271</p>
+            <small>I’m available for discussion and collaboration at any time.</small>
           </div>
 
           <div className="info-box">
             <h4>Connect with me</h4>
             <div className="social-icons">
-              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.facebook.com/allen.inoc.37" target="_blank" rel="noopener noreferrer">
                 <FaFacebook />
               </a>
 
-              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.instagram.com/allenaire_/" target="_blank" rel="noopener noreferrer">
                 <FaInstagram />
               </a>
 
-              <a href="https://github.com/Miccojames" target="_blank" rel="noopener noreferrer">
+              <a href="https://github.com/allenskoy" target="_blank" rel="noopener noreferrer">
                 <FaGithub />
               </a>
             </div>

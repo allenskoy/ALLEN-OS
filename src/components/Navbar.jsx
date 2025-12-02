@@ -16,7 +16,7 @@ export default function Navbar({ currentSection, setCurrentSection }) {
   return (
     <header className="navbar">
       <div className="navbar-container">
-        <h1 className="brand">Micco James Ang</h1>
+        <h1 className="brand">Allen E. Inoc</h1>
 
         {/* Hamburger toggle button */}
         <button

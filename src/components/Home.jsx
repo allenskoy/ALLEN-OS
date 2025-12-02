@@ -8,10 +8,10 @@ export default function Home({ setCurrentSection }) {
     <section id="home" className="home">
       <div className="home-content">
         <div className="intro">
-          <h1>Greetings! I'm Micco 👋</h1>
-          <h2>Student & Future Front-End Developer</h2>
+          <h1>Hi! I'm Allen 👋</h1>
+          <h2>Software Developer</h2>
           <p>
-            I am deeply passionate about building websites, web applications, and user interfaces that go beyond functionality to deliver visually captivating experiences. My focus is on crafting clean, responsive, and user‑friendly designs that not only solve problems but also engage and inspire users. I enjoy transforming ideas into interactive digital solutions, blending creativity with technical precision to ensure every project reflects both aesthetic appeal and practical usability.
+            I’m passionate about creating visually engaging websites, intuitive UI designs, and interactive web experiences. I focus on building clean, responsive, and user-friendly interfaces that not only function smoothly but also leave a strong visual impression. I love transforming ideas into real, interactive solutions—combining creativity, thoughtful design, and technical skill to ensure every project balances aesthetic appeal with real-world usability.
           </p>
 
           <div className="buttons">
@@ -25,15 +25,15 @@ export default function Home({ setCurrentSection }) {
           </div>
 
         <div className="social-icons">
-        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+        <a href="https://www.facebook.com/allen.inoc.37" target="_blank" rel="noopener noreferrer">
         <FaFacebook />
         </a>
 
-        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+        <a href="https://www.instagram.com/allenaire_/" target="_blank" rel="noopener noreferrer">
         <FaInstagram />
         </a>
 
-        <a href="https://github.com/Miccojames" target="_blank" rel="noopener noreferrer">
+        <a href="https://github.com/allenskoy" target="_blank" rel="noopener noreferrer">
         <FaGithub />
         </a>
         </div>
@@ -41,7 +41,7 @@ export default function Home({ setCurrentSection }) {
         </div>
 
         <div className="profile-section">
-          <img src={profilePic} alt="Micco James Ang" className="profile-pic" />
+          <img src={profilePic} alt="Allen E. Inoc" className="profile-pic" />
         </div>
       </div>
     </section>

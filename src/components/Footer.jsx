@@ -20,18 +20,18 @@ export default function Footer({ currentSection, setCurrentSection }) {
 
         {/* Studio Section */}
         <div className="footer-studio">
-          <h2 className="studio-name">Micco James Ang</h2>
+          <h2 className="studio-name">Allen Inoc</h2>
           <p className="studio-desc">
-            Frontend developer reshaping layouts into clean, responsive, story-rich experiences.
+            Software developer crafting scalable, efficient, and user-focused digital solutions.
           </p>
           <div className="footer-icons">
-            <a href="https://github.com/Miccojames" target="_blank" rel="noreferrer">
+            <a href="https://github.com/allenskoy" target="_blank" rel="noreferrer">
               <FaGithub />
             </a>
-            <a href="https://facebook.com" target="_blank" rel="noreferrer">
+            <a href="https://www.facebook.com/allen.inoc.37" target="_blank" rel="noreferrer">
               <FaFacebook />
             </a>
-            <a href="https://instagram.com" target="_blank" rel="noreferrer">
+            <a href="https://www.instagram.com/allenaire_/" target="_blank" rel="noreferrer">
               <FaInstagram />
             </a>
           </div>
@@ -69,18 +69,18 @@ export default function Footer({ currentSection, setCurrentSection }) {
         {/* Contact Section */}
         <div className="footer-contact">
           <h3>Contact</h3>
-          <p>Email: miccojamesang9@gmail.com</p>
-          <p>Phone: 0961-701-1008</p>
-          <p>Location: Datag, Buagsong, Cordova, Cebu, Philippines</p>
+          <p>Email: inoc.allen.37@gmail.com</p>
+          <p>Phone: +63 992 432 2271</p>
+          <p>Location: Alegria, Cordova, Cebu, Philippines</p>
         </div>
       </div>
 
       <div className="footer-bottom">
         <p>
-          © {new Date().getFullYear()} Micco James Ang. All rights reserved.
+          © {new Date().getFullYear()} Allen E. Inoc. All rights reserved.
         </p>
         <p>
-          Design direction, layout repositioning, and copywriting crafted in Cebu.
+          Designed and Developed by Allen E. Inoc
         </p>
       </div>
     </footer>

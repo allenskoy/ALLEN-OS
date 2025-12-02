@@ -3,7 +3,7 @@ import '../styles/about.css';
 import profilePic from '../assets/profile.jpg';
 
 export default function About() {
-  const stacks = ['HTML', 'JavaScript', 'React', 'Node', 'CSS', 'Tailwind', 'TypeScript'];
+  const stacks = ['HTML & CSS', 'JavaScript & TypeScript', 'Tailwind', 'Node', 'React', 'Express', "Next"];
 
   return (
     <section id="about" className="about">
@@ -12,7 +12,7 @@ export default function About() {
         <div className="about-text">
           <h2>About Me</h2>
           <p>
-            I'm Micco. I'm studying front-end development and enjoy building clean UI. I love turning ideas into interactive experiences that feel intuitive and visually engaging. My focus is on crafting responsive layouts, clean code, and seamless user journeys. Whether it's a portfolio site or a full-blown web app, I aim to build interfaces that not only look good but work beautifully across devices. I'm constantly learning new tools and techniques to push my skills further and bring creativity into every project.
+            I'm Allen, a software developer passionate about building reliable, efficient, and well-structured applications. I enjoy transforming concepts into functional systems that are intuitive, scalable, and maintainable. My focus is on writing clean code, designing solid architecture, and ensuring seamless user experiences across platforms. Whether it’s a portfolio, a production-grade app, or an experimental project, I strive to create solutions that not only work beautifully but are engineered with performance and longevity in mind. I'm always exploring new technologies, improving my coding practices, and pushing myself to evolve as a developer.
           </p>
 
           <h3>Tech Stacks</h3>
@@ -25,7 +25,7 @@ export default function About() {
 
         {/* Right: Profile Image */}
         <div className="about-image">
-          <img src={profilePic} alt="Micco James Ang" />
+          <img src={profilePic} alt="Allen E. Inoc" />
         </div>
       </div>
     </section>
